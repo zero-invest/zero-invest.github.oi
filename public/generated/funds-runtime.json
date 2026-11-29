@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-29T06:21:05.500Z",
+  "syncedAt": "2026-11-29T16:48:35.120Z",
   "funds": [
     {
       "code": "160221",
@@ -57185,9 +57185,13 @@
       "name": "巴西ETF易方达(520870)",
       "fundType": "指数型-海外股票",
       "benchmark": "巴西IBOVESPA指数收益率(使用估值汇率折算)",
-      "officialNavT1": 0.9052,
-      "navDate": "2026-11-25",
+      "officialNavT1": 0.9788,
+      "navDate": "2026-11-26",
       "navHistory": [
+        {
+          "date": "2026-11-26",
+          "nav": 0.9788
+        },
         {
           "date": "2026-11-25",
           "nav": 0.9052
@@ -58225,9 +58229,9 @@
       "disclosedHoldings": [],
       "fx": {
         "pair": "USD/CNY",
-        "currentRate": 6.66,
-        "previousCloseRate": 6.6615,
-        "quoteDate": "2026-11-27",
+        "currentRate": 6.6541,
+        "previousCloseRate": 6.6552,
+        "quoteDate": "2026-11-28",
         "quoteTime": "03:00:00",
         "source": "新浪外汇"
       },
@@ -59975,9 +59979,17 @@
       "name": "华安日经225ETF",
       "fundType": "指数型-海外股票",
       "benchmark": "日经225指数收益率",
-      "officialNavT1": 1.756,
-      "navDate": "2026-11-25",
+      "officialNavT1": 1.8041,
+      "navDate": "2026-11-27",
       "navHistory": [
+        {
+          "date": "2026-11-27",
+          "nav": 1.8041
+        },
+        {
+          "date": "2026-11-26",
+          "nav": 1.7672
+        },
         {
           "date": "2026-11-25",
           "nav": 1.756
@@ -61649,14 +61661,6 @@
         {
           "date": "2025-03-10",
           "nav": 1.2902
-        },
-        {
-          "date": "2025-03-07",
-          "nav": 1.2803
-        },
-        {
-          "date": "2025-03-06",
-          "nav": 1.3029
         }
       ],
       "marketPrice": 1.873,
@@ -61671,9 +61675,9 @@
       "disclosedHoldings": [],
       "fx": {
         "pair": "USD/CNY",
-        "currentRate": 6.66,
-        "previousCloseRate": 6.6615,
-        "quoteDate": "2026-11-27",
+        "currentRate": 6.6541,
+        "previousCloseRate": 6.6552,
+        "quoteDate": "2026-11-28",
         "quoteTime": "03:00:00",
         "source": "新浪外汇"
       },
@@ -61685,46 +61689,46 @@
         {
           "ticker": "EWJ",
           "name": "iShares MSCI Japan ETF",
-          "currentPrice": 87.25,
-          "previousClose": 86.64,
-          "quoteDate": "2026-11-25",
-          "quoteTime": "16:00:01",
+          "currentPrice": 89.07,
+          "previousClose": 87.25,
+          "quoteDate": "2026-11-27",
+          "quoteTime": "13:00:01",
           "currency": "USD",
           "weight": 0.4
         },
         {
           "ticker": "DXJ",
           "name": "WisdomTree Japan Hedged Equity Fund",
-          "currentPrice": 56.45,
-          "previousClose": 55.95,
-          "quoteDate": "2026-11-25",
-          "quoteTime": "16:00:01",
+          "currentPrice": 57.69,
+          "previousClose": 56.45,
+          "quoteDate": "2026-11-27",
+          "quoteTime": "13:00:01",
           "currency": "USD",
           "weight": 0.3
         },
         {
           "ticker": "HEWJ",
           "name": "iShares Currency Hedged MSCI Japan ETF",
-          "currentPrice": 59.51,
-          "previousClose": 59.02,
-          "quoteDate": "2026-11-25",
-          "quoteTime": "16:00:01",
+          "currentPrice": 60.82,
+          "previousClose": 59.51,
+          "quoteDate": "2026-11-27",
+          "quoteTime": "13:00:01",
           "currency": "USD",
           "weight": 0.2
         },
         {
           "ticker": "FLJP",
           "name": "Franklin FTSE Japan ETF",
-          "currentPrice": 37.36,
-          "previousClose": 37.12,
-          "quoteDate": "2026-11-25",
-          "quoteTime": "16:00:01",
+          "currentPrice": 38.1,
+          "previousClose": 37.36,
+          "quoteDate": "2026-11-27",
+          "quoteTime": "13:00:01",
           "currency": "USD",
           "weight": 0.1
         }
       ],
-      "proxyQuoteDate": "2026-11-25",
-      "proxyQuoteTime": "16:00:01",
+      "proxyQuoteDate": "2026-11-27",
+      "proxyQuoteTime": "13:00:01",
       "goldContinuousReturn": null,
       "goldContinuousSymbol": "",
       "goldContinuousSource": "",
@@ -202453,7 +202457,8 @@
             "impliedReturn": 0.002935498538991943,
             "adaptiveUsed": false,
             "adaptiveShockTriggered": false,
-            "createdAt": "2026-11-29T06:21:05.477Z"
+            "createdAt": "2026-11-29T06:21:05.477Z",
+            "futuresProxyPremiumRate": null
           }
         ],
         "errors": [
@@ -202479,7 +202484,10 @@
             "premiumError": -0.016090200417213207,
             "absPremiumError": 0.016090200417213207,
             "error": 0.015921758446426182,
-            "absError": 0.015921758446426182
+            "absError": 0.015921758446426182,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-02",
@@ -202491,7 +202499,10 @@
             "premiumError": 0.005795001319425008,
             "absPremiumError": 0.005795001319425008,
             "error": -0.005743143589069688,
-            "absError": 0.005743143589069688
+            "absError": 0.005743143589069688,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-03",
@@ -202503,7 +202514,10 @@
             "premiumError": 0.011292449415211459,
             "absPremiumError": 0.011292449415211459,
             "error": -0.01117466032445602,
-            "absError": 0.01117466032445602
+            "absError": 0.01117466032445602,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-04",
@@ -202530,7 +202544,10 @@
             "premiumError": 0.0001217927179042455,
             "absPremiumError": 0.0001217927179042455,
             "error": -0.00012137331429640241,
-            "absError": 0.00012137331429640241
+            "absError": 0.00012137331429640241,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-08",
@@ -202542,7 +202559,10 @@
             "premiumError": -0.013990829766185264,
             "absPremiumError": 0.013990829766185264,
             "error": 0.013967765330541226,
-            "absError": 0.013967765330541226
+            "absError": 0.013967765330541226,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-09",
@@ -202554,7 +202574,10 @@
             "premiumError": -0.027035519907684158,
             "absPremiumError": 0.027035519907684158,
             "error": 0.02696946665073252,
-            "absError": 0.02696946665073252
+            "absError": 0.02696946665073252,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-10",
@@ -202566,7 +202589,10 @@
             "premiumError": -0.01603863898724056,
             "absPremiumError": 0.01603863898724056,
             "error": 0.016166985681423496,
-            "absError": 0.016166985681423496
+            "absError": 0.016166985681423496,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-11",
@@ -202593,7 +202619,10 @@
             "premiumError": -0.004015944404220928,
             "absPremiumError": 0.004015944404220928,
             "error": 0.003991454852518617,
-            "absError": 0.003991454852518617
+            "absError": 0.003991454852518617,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-15",
@@ -202605,7 +202634,10 @@
             "premiumError": 0.001445448015104489,
             "absPremiumError": 0.001445448015104489,
             "error": -0.0014402647392899315,
-            "absError": 0.0014402647392899315
+            "absError": 0.0014402647392899315,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-16",
@@ -202617,7 +202649,10 @@
             "premiumError": 0.008889804084758923,
             "absPremiumError": 0.008889804084758923,
             "error": -0.008784117868462116,
-            "absError": 0.008784117868462116
+            "absError": 0.008784117868462116,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-17",
@@ -202629,7 +202664,10 @@
             "premiumError": -0.010517921597055446,
             "absPremiumError": 0.010517921597055446,
             "error": 0.010392886052434047,
-            "absError": 0.010392886052434047
+            "absError": 0.010392886052434047,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-18",
@@ -202656,7 +202694,10 @@
             "premiumError": -0.007348461614663959,
             "absPremiumError": 0.007348461614663959,
             "error": 0.007258448214315871,
-            "absError": 0.007258448214315871
+            "absError": 0.007258448214315871,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-22",
@@ -202668,7 +202709,10 @@
             "premiumError": -0.007518856452233269,
             "absPremiumError": 0.007518856452233269,
             "error": 0.007363181754834303,
-            "absError": 0.007363181754834303
+            "absError": 0.007363181754834303,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-23",
@@ -202680,7 +202724,10 @@
             "premiumError": -0.015794191008182468,
             "absPremiumError": 0.015794191008182468,
             "error": 0.015423712704550674,
-            "absError": 0.015423712704550674
+            "absError": 0.015423712704550674,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-09-24",
@@ -202734,7 +202781,10 @@
             "premiumError": -0.013417210367587806,
             "absPremiumError": 0.013417210367587806,
             "error": 0.013288585442755352,
-            "absError": 0.013288585442755352
+            "absError": 0.013288585442755352,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-10-09",
@@ -202761,7 +202811,10 @@
             "premiumError": 0.0048753055763217645,
             "absPremiumError": 0.0048753055763217645,
             "error": -0.004741736314499145,
-            "absError": 0.004741736314499145
+            "absError": 0.004741736314499145,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-10-13",
@@ -202773,7 +202826,10 @@
             "premiumError": 0.0027265150691018203,
             "absPremiumError": 0.0027265150691018203,
             "error": -0.002674186232863418,
-            "absError": 0.002674186232863418
+            "absError": 0.002674186232863418,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-10-14",
@@ -202785,7 +202841,10 @@
             "premiumError": 0.0027369114826083507,
             "absPremiumError": 0.0027369114826083507,
             "error": -0.0026953958455651073,
-            "absError": 0.0026953958455651073
+            "absError": 0.0026953958455651073,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-10-15",
@@ -202797,7 +202856,10 @@
             "premiumError": 0.01618808161917029,
             "absPremiumError": 0.01618808161917029,
             "error": -0.016056101203782536,
-            "absError": 0.016056101203782536
+            "absError": 0.016056101203782536,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-10-16",
@@ -202824,7 +202886,10 @@
             "premiumError": -0.002454419229783289,
             "absPremiumError": 0.002454419229783289,
             "error": 0.0024026548533278014,
-            "absError": 0.0024026548533278014
+            "absError": 0.0024026548533278014,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-10-20",
@@ -202836,7 +202901,10 @@
             "premiumError": 0.014999376881475679,
             "absPremiumError": 0.014999376881475679,
             "error": -0.014874439504111603,
-            "absError": 0.014874439504111603
+            "absError": 0.014874439504111603,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-10-21",
@@ -202848,7 +202916,10 @@
             "premiumError": 0.0032655669825965017,
             "absPremiumError": 0.0032655669825965017,
             "error": -0.0032378717458674267,
-            "absError": 0.0032378717458674267
+            "absError": 0.0032378717458674267,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-10-22",
@@ -202860,7 +202931,10 @@
             "premiumError": -0.01699738280178331,
             "absPremiumError": 0.01699738280178331,
             "error": 0.016983677931715624,
-            "absError": 0.016983677931715624
+            "absError": 0.016983677931715624,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-10-23",
@@ -202926,7 +203000,10 @@
             "premiumError": 0.004169311013011656,
             "absPremiumError": 0.004169311013011656,
             "error": -0.004119405130569187,
-            "absError": 0.004119405130569187
+            "absError": 0.004119405130569187,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-03",
@@ -202938,7 +203015,10 @@
             "premiumError": 0.024828229122408674,
             "absPremiumError": 0.024828229122408674,
             "error": -0.024725974327297617,
-            "absError": 0.024725974327297617
+            "absError": 0.024725974327297617,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-04",
@@ -202950,7 +203030,10 @@
             "premiumError": 0.02632080886398036,
             "absPremiumError": 0.02632080886398036,
             "error": -0.02582713352616206,
-            "absError": 0.02582713352616206
+            "absError": 0.02582713352616206,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-05",
@@ -202962,7 +203045,10 @@
             "premiumError": -0.034287073845510996,
             "absPremiumError": 0.034287073845510996,
             "error": 0.03397232156514596,
-            "absError": 0.03397232156514596
+            "absError": 0.03397232156514596,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-06",
@@ -202989,7 +203075,10 @@
             "premiumError": 0.021250259707982888,
             "absPremiumError": 0.021250259707982888,
             "error": -0.0209160859870553,
-            "absError": 0.0209160859870553
+            "absError": 0.0209160859870553,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-10",
@@ -203001,7 +203090,10 @@
             "premiumError": 0.01735983808027508,
             "absPremiumError": 0.01735983808027508,
             "error": -0.01682252159688935,
-            "absError": 0.01682252159688935
+            "absError": 0.01682252159688935,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-11",
@@ -203013,7 +203105,10 @@
             "premiumError": 0.00855437247721702,
             "absPremiumError": 0.00855437247721702,
             "error": -0.008337299939072396,
-            "absError": 0.008337299939072396
+            "absError": 0.008337299939072396,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-12",
@@ -203025,7 +203120,10 @@
             "premiumError": -0.013804487923066766,
             "absPremiumError": 0.013804487923066766,
             "error": 0.013454021707048236,
-            "absError": 0.013454021707048236
+            "absError": 0.013454021707048236,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-13",
@@ -203052,7 +203150,10 @@
             "premiumError": -0.0313973352170942,
             "absPremiumError": 0.0313973352170942,
             "error": 0.030816309229222405,
-            "absError": 0.030816309229222405
+            "absError": 0.030816309229222405,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-17",
@@ -203064,7 +203165,10 @@
             "premiumError": -0.03717890844069194,
             "absPremiumError": 0.03717890844069194,
             "error": 0.03625036898284395,
-            "absError": 0.03625036898284395
+            "absError": 0.03625036898284395,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-18",
@@ -203076,7 +203180,10 @@
             "premiumError": -0.02275623132939608,
             "absPremiumError": 0.02275623132939608,
             "error": 0.022500119876503133,
-            "absError": 0.022500119876503133
+            "absError": 0.022500119876503133,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-19",
@@ -203088,7 +203195,10 @@
             "premiumError": -0.03084689837991217,
             "absPremiumError": 0.03084689837991217,
             "error": 0.03046605794910051,
-            "absError": 0.03046605794910051
+            "absError": 0.03046605794910051,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-20",
@@ -203115,7 +203225,10 @@
             "premiumError": -0.020484376337629007,
             "absPremiumError": 0.020484376337629007,
             "error": 0.020853955924026613,
-            "absError": 0.020853955924026613
+            "absError": 0.020853955924026613,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-24",
@@ -203127,7 +203240,10 @@
             "premiumError": -0.003345886904692952,
             "absPremiumError": 0.003345886904692952,
             "error": 0.003287557526974405,
-            "absError": 0.003287557526974405
+            "absError": 0.003287557526974405,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-25",
@@ -203139,7 +203255,10 @@
             "premiumError": 0.018292938894426958,
             "absPremiumError": 0.018292938894426958,
             "error": -0.01819418847182208,
-            "absError": 0.01819418847182208
+            "absError": 0.01819418847182208,
+            "futuresProxyPremiumRate": null,
+            "futuresProxyPremiumError": null,
+            "absFuturesProxyPremiumError": null
           },
           {
             "date": "2026-11-26",
@@ -222483,7 +222602,7 @@
         "betaGap": -0.000002613299988522959,
         "adaptiveK": 1,
         "adaptiveBias": 0,
-        "lastTargetReturn": -0.028062212874301218,
+        "lastTargetReturn": 0.02088048890900862,
         "learningRate": 0.24,
         "sampleCount": 121,
         "meanAbsError": 0.013381164692149158,
@@ -223424,20 +223543,19 @@
           },
           {
             "estimateDate": "2026-11-27",
-            "estimatedNav": 1.775003717428073,
+            "estimatedNav": 1.819778714010866,
             "marketPrice": 1.873,
-            "premiumRate": 0.05520905765421191,
-            "futuresProxyPremiumRate": 0.05167712529891344,
+            "premiumRate": 0.02924602072733995,
             "marketPriceDate": "2026-11-27",
             "marketPriceTime": "16:14:35",
             "marketPriceType": "intraday",
-            "anchorNav": 1.7672,
-            "leadReturn": 0.0078042221091539025,
-            "closeGapReturn": -0.000015028328398947188,
-            "impliedReturn": 0.004415865452734902,
+            "anchorNav": 1.8041,
+            "leadReturn": 0.021317091569750618,
+            "closeGapReturn": -0.00016528428897710779,
+            "impliedReturn": 0.008690601413927232,
             "adaptiveUsed": false,
             "adaptiveShockTriggered": false,
-            "createdAt": "2026-11-27T08:23:20.616Z"
+            "createdAt": "2026-11-29T16:48:35.088Z"
           }
         ],
         "errors": [
@@ -223463,10 +223581,7 @@
             "premiumError": -0.005610729469014197,
             "absPremiumError": 0.005610729469014197,
             "error": 0.005369356356297761,
-            "absError": 0.005369356356297761,
-            "futuresProxyPremiumRate": 0.05246728657791189,
-            "futuresProxyPremiumError": 0.00190273085871695,
-            "absFuturesProxyPremiumError": 0.00190273085871695
+            "absError": 0.005369356356297761
           },
           {
             "date": "2026-09-02",
@@ -223478,10 +223593,7 @@
             "premiumError": 0.0004774909594646992,
             "absPremiumError": 0.0004774909594646992,
             "error": -0.0004542601658702461,
-            "absError": 0.0004542601658702461,
-            "futuresProxyPremiumRate": 0.015844444498984922,
-            "futuresProxyPremiumError": -0.034817907609418386,
-            "absFuturesProxyPremiumError": 0.034817907609418386
+            "absError": 0.0004542601658702461
           },
           {
             "date": "2026-09-03",
@@ -223493,10 +223605,7 @@
             "premiumError": -0.00785031612175735,
             "absPremiumError": 0.00785031612175735,
             "error": 0.007509270424196801,
-            "absError": 0.007509270424196801,
-            "futuresProxyPremiumRate": 0.048004275959812714,
-            "futuresProxyPremiumError": -0.00526266232296968,
-            "absFuturesProxyPremiumError": 0.00526266232296968
+            "absError": 0.007509270424196801
           },
           {
             "date": "2026-09-04",
@@ -223508,10 +223617,7 @@
             "premiumError": -0.00048268526409311896,
             "absPremiumError": 0.00048268526409311896,
             "error": 0.00046334316691187816,
-            "absError": 0.00046334316691187816,
-            "futuresProxyPremiumRate": 0.03903276456471594,
-            "futuresProxyPremiumError": -0.0031945682140677167,
-            "absFuturesProxyPremiumError": 0.0031945682140677167
+            "absError": 0.00046334316691187816
           },
           {
             "date": "2026-09-07",
@@ -223523,10 +223629,7 @@
             "premiumError": -0.00048318324512575117,
             "absPremiumError": 0.00048318324512575117,
             "error": 0.000463344950598632,
-            "absError": 0.000463344950598632,
-            "futuresProxyPremiumRate": 0.04432276323044171,
-            "futuresProxyPremiumError": 0.0010241904974896965,
-            "absFuturesProxyPremiumError": 0.0010241904974896965
+            "absError": 0.000463344950598632
           },
           {
             "date": "2026-09-08",
@@ -223538,10 +223641,7 @@
             "premiumError": 0.005140812707870701,
             "absPremiumError": 0.005140812707870701,
             "error": -0.004911037813266517,
-            "absError": 0.004911037813266517,
-            "futuresProxyPremiumRate": 0.0595978743956842,
-            "futuresProxyPremiumError": 0.017951245560443363,
-            "absFuturesProxyPremiumError": 0.017951245560443363
+            "absError": 0.004911037813266517
           },
           {
             "date": "2026-09-09",
@@ -223553,10 +223653,7 @@
             "premiumError": 0.005280300550187356,
             "absPremiumError": 0.005280300550187356,
             "error": -0.0050298987809551665,
-            "absError": 0.0050298987809551665,
-            "futuresProxyPremiumRate": 0.05692357105457568,
-            "futuresProxyPremiumError": 0.012421205961419934,
-            "absFuturesProxyPremiumError": 0.012421205961419934
+            "absError": 0.0050298987809551665
           },
           {
             "date": "2026-09-10",
@@ -223568,10 +223665,7 @@
             "premiumError": 0.0003964832635969806,
             "absPremiumError": 0.0003964832635969806,
             "error": -0.0003806842561374646,
-            "absError": 0.0003806842561374646,
-            "futuresProxyPremiumRate": 0.05140468455746272,
-            "futuresProxyPremiumError": 0.010299563263662215,
-            "absFuturesProxyPremiumError": 0.010299563263662215
+            "absError": 0.0003806842561374646
           },
           {
             "date": "2026-09-11",
@@ -223583,10 +223677,7 @@
             "premiumError": -0.007717628735911086,
             "absPremiumError": 0.007717628735911086,
             "error": 0.007458012141474457,
-            "absError": 0.007458012141474457,
-            "futuresProxyPremiumRate": 0.02525840558447623,
-            "futuresProxyPremiumError": -0.017269651119599327,
-            "absFuturesProxyPremiumError": 0.017269651119599327
+            "absError": 0.007458012141474457
           },
           {
             "date": "2026-09-14",
@@ -223598,10 +223689,7 @@
             "premiumError": -0.009455325324999375,
             "absPremiumError": 0.009455325324999375,
             "error": 0.00924639420174267,
-            "absError": 0.00924639420174267,
-            "futuresProxyPremiumRate": 0.04283129902609217,
-            "futuresProxyPremiumError": 0.010780016974810236,
-            "absFuturesProxyPremiumError": 0.010780016974810236
+            "absError": 0.00924639420174267
           },
           {
             "date": "2026-09-15",
@@ -223613,10 +223701,7 @@
             "premiumError": 0.00312126200644558,
             "absPremiumError": 0.00312126200644558,
             "error": -0.0030071521727749184,
-            "absError": 0.0030071521727749184,
-            "futuresProxyPremiumRate": 0.03732935190403874,
-            "futuresProxyPremiumError": 0.0025044684830646258,
-            "absFuturesProxyPremiumError": 0.0025044684830646258
+            "absError": 0.0030071521727749184
           },
           {
             "date": "2026-09-16",
@@ -223628,10 +223713,7 @@
             "premiumError": -0.004988577821182227,
             "absPremiumError": 0.004988577821182227,
             "error": 0.004810787237540026,
-            "absError": 0.004810787237540026,
-            "futuresProxyPremiumRate": 0.041446668893495575,
-            "futuresProxyPremiumError": -0.0004985596510496126,
-            "absFuturesProxyPremiumError": 0.0004985596510496126
+            "absError": 0.004810787237540026
           },
           {
             "date": "2026-09-17",
@@ -223643,10 +223725,7 @@
             "premiumError": -0.0010462544786653538,
             "absPremiumError": 0.0010462544786653538,
             "error": 0.0010065318608063478,
-            "absError": 0.0010065318608063478,
-            "futuresProxyPremiumRate": 0.03543896661606327,
-            "futuresProxyPremiumError": -0.005072126886313866,
-            "absFuturesProxyPremiumError": 0.005072126886313866
+            "absError": 0.0010065318608063478
           },
           {
             "date": "2026-09-18",
@@ -223658,10 +223737,7 @@
             "premiumError": 0.0036409062049824747,
             "absPremiumError": 0.0036409062049824747,
             "error": -0.003493134067579673,
-            "absError": 0.003493134067579673,
-            "futuresProxyPremiumRate": 0.04705211732912895,
-            "futuresProxyPremiumError": 0.008389426092998198,
-            "absFuturesProxyPremiumError": 0.008389426092998198
+            "absError": 0.003493134067579673
           },
           {
             "date": "2026-09-21",
@@ -223673,10 +223749,7 @@
             "premiumError": -0.0025887272361699853,
             "absPremiumError": 0.0025887272361699853,
             "error": 0.0024848288347920633,
-            "absError": 0.0024848288347920633,
-            "futuresProxyPremiumRate": 0.03446514778576781,
-            "futuresProxyPremiumError": -0.010428396001417983,
-            "absFuturesProxyPremiumError": 0.010428396001417983
+            "absError": 0.0024848288347920633
           },
           {
             "date": "2026-09-22",
@@ -223688,10 +223761,7 @@
             "premiumError": -0.002537323554298254,
             "absPremiumError": 0.002537323554298254,
             "error": 0.0024011692558878472,
-            "absError": 0.0024011692558878472,
-            "futuresProxyPremiumRate": 0.049376779829168216,
-            "futuresProxyPremiumError": -0.009863876102284008,
-            "absFuturesProxyPremiumError": 0.009863876102284008
+            "absError": 0.0024011692558878472
           },
           {
             "date": "2026-09-23",
@@ -223703,10 +223773,7 @@
             "premiumError": 0.0026327192196027305,
             "absPremiumError": 0.0026327192196027305,
             "error": -0.0024455733232910948,
-            "absError": 0.0024455733232910948,
-            "futuresProxyPremiumRate": 0.08922191306796323,
-            "futuresProxyPremiumError": 0.015330287452199443,
-            "absFuturesProxyPremiumError": 0.015330287452199443
+            "absError": 0.0024455733232910948
           },
           {
             "date": "2026-09-24",
@@ -223718,10 +223785,7 @@
             "premiumError": -0.0062809510424324255,
             "absPremiumError": 0.0062809510424324255,
             "error": 0.006062448962572686,
-            "absError": 0.006062448962572686,
-            "futuresProxyPremiumRate": 0.05197467259257782,
-            "futuresProxyPremiumError": 0.009651837946908604,
-            "absFuturesProxyPremiumError": 0.009651837946908604
+            "absError": 0.006062448962572686
           },
           {
             "date": "2026-09-28",
@@ -223745,10 +223809,7 @@
             "premiumError": -0.0003880613074145334,
             "absPremiumError": 0.0003880613074145334,
             "error": 0.00037017862309118854,
-            "absError": 0.00037017862309118854,
-            "futuresProxyPremiumRate": 0.059587851635432676,
-            "futuresProxyPremiumError": 0.010891532617027577,
-            "absFuturesProxyPremiumError": 0.010891532617027577
+            "absError": 0.00037017862309118854
           },
           {
             "date": "2026-10-08",
@@ -223760,10 +223821,7 @@
             "premiumError": -0.0003400825745785152,
             "absPremiumError": 0.0003400825745785152,
             "error": 0.0003303984269633631,
-            "absError": 0.0003303984269633631,
-            "futuresProxyPremiumRate": 0.039046772713120736,
-            "futuresProxyPremiumError": 0.009396176453086547,
-            "absFuturesProxyPremiumError": 0.009396176453086547
+            "absError": 0.0003303984269633631
           },
           {
             "date": "2026-10-09",
@@ -223775,10 +223833,7 @@
             "premiumError": -0.0020505205914136404,
             "absPremiumError": 0.0020505205914136404,
             "error": 0.0019677445766888013,
-            "absError": 0.0019677445766888013,
-            "futuresProxyPremiumRate": 0.03720609695237043,
-            "futuresProxyPremiumError": -0.006910866461696807,
-            "absFuturesProxyPremiumError": 0.006910866461696807
+            "absError": 0.0019677445766888013
           },
           {
             "date": "2026-10-12",
@@ -223790,10 +223845,7 @@
             "premiumError": -0.0037805373444466106,
             "absPremiumError": 0.0037805373444466106,
             "error": 0.0036474110104596225,
-            "absError": 0.0036474110104596225,
-            "futuresProxyPremiumRate": 0.0426472654826644,
-            "futuresProxyPremiumError": 0.00376484406240829,
-            "absFuturesProxyPremiumError": 0.00376484406240829
+            "absError": 0.0036474110104596225
           },
           {
             "date": "2026-10-13",
@@ -223805,10 +223857,7 @@
             "premiumError": -0.0026219540022218712,
             "absPremiumError": 0.0026219540022218712,
             "error": 0.002531070371721622,
-            "absError": 0.002531070371721622,
-            "futuresProxyPremiumRate": 0.03989732116660094,
-            "futuresProxyPremiumError": 0.00136817488886809,
-            "absFuturesProxyPremiumError": 0.00136817488886809
+            "absError": 0.002531070371721622
           },
           {
             "date": "2026-10-14",
@@ -223820,10 +223869,7 @@
             "premiumError": 0.0035421548430638605,
             "absPremiumError": 0.0035421548430638605,
             "error": -0.0033888163068485078,
-            "absError": 0.0033888163068485078,
-            "futuresProxyPremiumRate": 0.055580811860075574,
-            "futuresProxyPremiumError": 0.013874560672539893,
-            "absFuturesProxyPremiumError": 0.013874560672539893
+            "absError": 0.0033888163068485078
           },
           {
             "date": "2026-10-15",
@@ -223835,10 +223881,7 @@
             "premiumError": -0.000301301548974342,
             "absPremiumError": 0.000301301548974342,
             "error": 0.00028776699572197195,
-            "absError": 0.00028776699572197195,
-            "futuresProxyPremiumRate": 0.05195576563395554,
-            "futuresProxyPremiumError": 0.004621435788415118,
-            "absFuturesProxyPremiumError": 0.004621435788415118
+            "absError": 0.00028776699572197195
           },
           {
             "date": "2026-10-16",
@@ -223850,10 +223893,7 @@
             "premiumError": 0.0023847601569015886,
             "absPremiumError": 0.0023847601569015886,
             "error": -0.002269823441584884,
-            "absError": 0.002269823441584884,
-            "futuresProxyPremiumRate": 0.052922103316067615,
-            "futuresProxyPremiumError": 0.004670010750828846,
-            "absFuturesProxyPremiumError": 0.004670010750828846
+            "absError": 0.002269823441584884
           },
           {
             "date": "2026-10-19",
@@ -223865,10 +223905,7 @@
             "premiumError": -0.002916080790103859,
             "absPremiumError": 0.002916080790103859,
             "error": 0.0027941710496388605,
-            "absError": 0.0027941710496388605,
-            "futuresProxyPremiumRate": 0.044715826658223046,
-            "futuresProxyPremiumError": -0.0018302747351952586,
-            "absFuturesProxyPremiumError": 0.0018302747351952586
+            "absError": 0.0027941710496388605
           },
           {
             "date": "2026-10-20",
@@ -223880,10 +223917,7 @@
             "premiumError": -0.018869103792270803,
             "absPremiumError": 0.018869103792270803,
             "error": 0.018307242711944616,
-            "absError": 0.018307242711944616,
-            "futuresProxyPremiumRate": 0.04790315849497606,
-            "futuresProxyPremiumError": -0.0036691685490490844,
-            "absFuturesProxyPremiumError": 0.0036691685490490844
+            "absError": 0.018307242711944616
           },
           {
             "date": "2026-10-21",
@@ -223895,10 +223929,7 @@
             "premiumError": 0.0003222070478756667,
             "absPremiumError": 0.0003222070478756667,
             "error": -0.0003083908409627911,
-            "absError": 0.0003083908409627911,
-            "futuresProxyPremiumRate": 0.04242351038268666,
-            "futuresProxyPremiumError": -0.0020552464036858176,
-            "absFuturesProxyPremiumError": 0.0020552464036858176
+            "absError": 0.0003083908409627911
           },
           {
             "date": "2026-10-22",
@@ -223910,10 +223941,7 @@
             "premiumError": 0.004767141077616444,
             "absPremiumError": 0.004767141077616444,
             "error": -0.004520085190408141,
-            "absError": 0.004520085190408141,
-            "futuresProxyPremiumRate": 0.06598584887873771,
-            "futuresProxyPremiumError": 0.016095637981530908,
-            "absFuturesProxyPremiumError": 0.016095637981530908
+            "absError": 0.004520085190408141
           },
           {
             "date": "2026-10-23",
@@ -223925,10 +223953,7 @@
             "premiumError": 0.003235885368983338,
             "absPremiumError": 0.003235885368983338,
             "error": -0.0030839974425604932,
-            "absError": 0.0030839974425604932,
-            "futuresProxyPremiumRate": 0.05186990683471304,
-            "futuresProxyPremiumError": 0.005855450965833731,
-            "absFuturesProxyPremiumError": 0.005855450965833731
+            "absError": 0.0030839974425604932
           },
           {
             "date": "2026-10-27",
@@ -223964,10 +223989,7 @@
             "premiumError": 0.009625255276148437,
             "absPremiumError": 0.009625255276148437,
             "error": -0.009109610873627605,
-            "absError": 0.009109610873627605,
-            "futuresProxyPremiumRate": 0.07012506058487378,
-            "futuresProxyPremiumError": 0.023145878012470922,
-            "absFuturesProxyPremiumError": 0.023145878012470922
+            "absError": 0.009109610873627605
           },
           {
             "date": "2026-11-02",
@@ -223979,10 +224001,7 @@
             "premiumError": -0.0040927045632559444,
             "absPremiumError": 0.0040927045632559444,
             "error": 0.003923547802069383,
-            "absError": 0.003923547802069383,
-            "futuresProxyPremiumRate": 0.04454451575380558,
-            "futuresProxyPremiumError": -0.002661404123714295,
-            "absFuturesProxyPremiumError": 0.002661404123714295
+            "absError": 0.003923547802069383
           },
           {
             "date": "2026-11-03",
@@ -223994,10 +224013,7 @@
             "premiumError": 0.0003434259365886483,
             "absPremiumError": 0.0003434259365886483,
             "error": -0.0003324407955660469,
-            "absError": 0.0003324407955660469,
-            "futuresProxyPremiumRate": 0.033078815915279725,
-            "futuresProxyPremiumError": 0.0003783399928602993,
-            "absFuturesProxyPremiumError": 0.0003783399928602993
+            "absError": 0.0003324407955660469
           },
           {
             "date": "2026-11-04",
@@ -224009,10 +224025,7 @@
             "premiumError": -0.007749970873046408,
             "absPremiumError": 0.007749970873046408,
             "error": 0.00741572227640952,
-            "absError": 0.00741572227640952,
-            "futuresProxyPremiumRate": 0.0391468331739071,
-            "futuresProxyPremiumError": -0.013676103511284898,
-            "absFuturesProxyPremiumError": 0.013676103511284898
+            "absError": 0.00741572227640952
           },
           {
             "date": "2026-11-05",
@@ -224024,10 +224037,7 @@
             "premiumError": 0.02456352936886641,
             "absPremiumError": 0.02456352936886641,
             "error": -0.022870967719497926,
-            "absError": 0.022870967719497926,
-            "futuresProxyPremiumRate": 0.11053021051410616,
-            "futuresProxyPremiumError": 0.06108892862500648,
-            "absFuturesProxyPremiumError": 0.06108892862500648
+            "absError": 0.022870967719497926
           },
           {
             "date": "2026-11-06",
@@ -224039,10 +224049,7 @@
             "premiumError": 0.00013255092957864534,
             "absPremiumError": 0.00013255092957864534,
             "error": -0.00012530899392360073,
-            "absError": 0.00012530899392360073,
-            "futuresProxyPremiumRate": 0.05739463585039006,
-            "futuresProxyPremiumError": -0.00026543790086708263,
-            "absFuturesProxyPremiumError": 0.00026543790086708263
+            "absError": 0.00012530899392360073
           },
           {
             "date": "2026-11-09",
@@ -224054,10 +224061,7 @@
             "premiumError": -0.014701164093208208,
             "absPremiumError": 0.014701164093208208,
             "error": 0.01419042788378011,
-            "absError": 0.01419042788378011,
-            "futuresProxyPremiumRate": 0.01648793537942539,
-            "futuresProxyPremiumError": -0.03420482908065825,
-            "absFuturesProxyPremiumError": 0.03420482908065825
+            "absError": 0.01419042788378011
           },
           {
             "date": "2026-11-10",
@@ -224069,10 +224073,7 @@
             "premiumError": 0.03613351152940103,
             "absPremiumError": 0.03613351152940103,
             "error": -0.0334283068293586,
-            "absError": 0.0334283068293586,
-            "futuresProxyPremiumRate": 0.05351210487464875,
-            "futuresProxyPremiumError": 0.008720048924619306,
-            "absFuturesProxyPremiumError": 0.008720048924619306
+            "absError": 0.0334283068293586
           },
           {
             "date": "2026-11-11",
@@ -224084,10 +224085,7 @@
             "premiumError": -0.009988742272775353,
             "absPremiumError": 0.009988742272775353,
             "error": 0.00964766548139906,
-            "absError": 0.00964766548139906,
-            "futuresProxyPremiumRate": 0.025196294219997695,
-            "futuresProxyPremiumError": -0.020145745908497714,
-            "absFuturesProxyPremiumError": 0.020145745908497714
+            "absError": 0.00964766548139906
           },
           {
             "date": "2026-11-12",
@@ -224099,10 +224097,7 @@
             "premiumError": -0.0005481517326075824,
             "absPremiumError": 0.0005481517326075824,
             "error": 0.0005272862192444716,
-            "absError": 0.0005272862192444716,
-            "futuresProxyPremiumRate": 0.04156200535251964,
-            "futuresProxyPremiumError": 0.0014423408405264126,
-            "absFuturesProxyPremiumError": 0.0014423408405264126
+            "absError": 0.0005272862192444716
           },
           {
             "date": "2026-11-13",
@@ -224114,10 +224109,7 @@
             "premiumError": -0.0021244057428244645,
             "absPremiumError": 0.0021244057428244645,
             "error": 0.0020270825566641726,
-            "absError": 0.0020270825566641726,
-            "futuresProxyPremiumRate": 0.046550584780191695,
-            "futuresProxyPremiumError": -0.0035852775459845887,
-            "absFuturesProxyPremiumError": 0.0035852775459845887
+            "absError": 0.0020270825566641726
           },
           {
             "date": "2026-11-16",
@@ -224129,10 +224121,7 @@
             "premiumError": 0.00675309876597141,
             "absPremiumError": 0.00675309876597141,
             "error": -0.006397950799444163,
-            "absError": 0.006397950799444163,
-            "futuresProxyPremiumRate": 0.06969423834287802,
-            "futuresProxyPremiumError": 0.02093769384026012,
-            "absFuturesProxyPremiumError": 0.02093769384026012
+            "absError": 0.006397950799444163
           },
           {
             "date": "2026-11-17",
@@ -224144,10 +224133,7 @@
             "premiumError": 0.004522037964105108,
             "absPremiumError": 0.004522037964105108,
             "error": -0.004304770792666224,
-            "absError": 0.004304770792666224,
-            "futuresProxyPremiumRate": 0.06081103890714701,
-            "futuresProxyPremiumError": 0.014861824880544772,
-            "absFuturesProxyPremiumError": 0.014861824880544772
+            "absError": 0.004304770792666224
           },
           {
             "date": "2026-11-18",
@@ -224159,10 +224145,7 @@
             "premiumError": 0.0016432639130106175,
             "absPremiumError": 0.0016432639130106175,
             "error": -0.0015603425606576238,
-            "absError": 0.0015603425606576238,
-            "futuresProxyPremiumRate": 0.058838093382097334,
-            "futuresProxyPremiumError": 0.007338313937897967,
-            "absFuturesProxyPremiumError": 0.007338313937897967
+            "absError": 0.0015603425606576238
           },
           {
             "date": "2026-11-19",
@@ -224174,10 +224157,7 @@
             "premiumError": 0.003034870737445017,
             "absPremiumError": 0.003034870737445017,
             "error": -0.002893618452499913,
-            "absError": 0.002893618452499913,
-            "futuresProxyPremiumRate": 0.05806865014328477,
-            "futuresProxyPremiumError": 0.012288417139948438,
-            "absFuturesProxyPremiumError": 0.012288417139948438
+            "absError": 0.002893618452499913
           },
           {
             "date": "2026-11-20",
@@ -224189,10 +224169,7 @@
             "premiumError": 0.016527881139428935,
             "absPremiumError": 0.016527881139428935,
             "error": -0.015601973286740956,
-            "absError": 0.015601973286740956,
-            "futuresProxyPremiumRate": 0.08937200048188498,
-            "futuresProxyPremiumError": 0.046554320923873904,
-            "absFuturesProxyPremiumError": 0.046554320923873904
+            "absError": 0.015601973286740956
           },
           {
             "date": "2026-11-23",
@@ -224204,10 +224181,7 @@
             "premiumError": 0.019726323666520384,
             "absPremiumError": 0.019726323666520384,
             "error": -0.018695136571714177,
-            "absError": 0.018695136571714177,
-            "futuresProxyPremiumRate": -0.004901917888933349,
-            "futuresProxyPremiumError": -0.04033363443520099,
-            "absFuturesProxyPremiumError": 0.04033363443520099
+            "absError": 0.018695136571714177
           },
           {
             "date": "2026-11-24",
@@ -224219,10 +224193,7 @@
             "premiumError": 0.019148124549365875,
             "absPremiumError": 0.019148124549365875,
             "error": -0.018078495256657723,
-            "absError": 0.018078495256657723,
-            "futuresProxyPremiumRate": 0.04140882693902004,
-            "futuresProxyPremiumError": 0.0013911150886851686,
-            "absFuturesProxyPremiumError": 0.0013911150886851686
+            "absError": 0.018078495256657723
           },
           {
             "date": "2026-11-25",
@@ -224234,42 +224205,31 @@
             "premiumError": -0.030447186968059148,
             "absPremiumError": 0.030447186968059148,
             "error": 0.030437917968834105,
-            "absError": 0.030437917968834105,
-            "futuresProxyPremiumRate": 0.0227719213439479,
-            "futuresProxyPremiumError": -0.0074103110022936125,
-            "absFuturesProxyPremiumError": 0.0074103110022936125
+            "absError": 0.030437917968834105
           },
           {
             "date": "2026-11-26",
             "marketPrice": 1.814,
-            "marketPriceType": "intraday",
-            "estimatedNav": 1.775003717915829,
+            "estimatedNav": 1.7622431421972742,
             "actualNav": 1.7672,
-            "premiumRate": 0.021969690367724892,
-            "futuresProxyPremiumRate": 0.018747810986320834,
+            "premiumRate": 0.029369873295799653,
             "actualPremiumRate": 0.026482571299230484,
-            "premiumError": -0.004512880931505592,
-            "absPremiumError": 0.004512880931505592,
-            "futuresProxyPremiumError": -0.00773476031290965,
-            "absFuturesProxyPremiumError": 0.00773476031290965,
-            "error": 0.004415865728739643,
-            "absError": 0.004415865728739643
+            "premiumError": 0.0028873019965691693,
+            "absPremiumError": 0.0028873019965691693,
+            "error": -0.0028049217987358155,
+            "absError": 0.0028049217987358155
           },
           {
             "date": "2026-11-27",
             "marketPrice": 1.873,
-            "marketPriceType": "intraday",
-            "estimatedNav": 1.8219723566757373,
+            "estimatedNav": 1.775003717428073,
             "actualNav": 1.8041,
-            "premiumRate": 0.02800681532697058,
-            "futuresProxyPremiumRate": 0.016689548441294777,
+            "premiumRate": 0.05520905765421191,
             "actualPremiumRate": 0.038190787650352,
-            "premiumError": -0.010183972323381418,
-            "absPremiumError": 0.010183972323381418,
-            "futuresProxyPremiumError": -0.02150123920905722,
-            "absFuturesProxyPremiumError": 0.02150123920905722,
-            "error": 0.009906522185985978,
-            "absError": 0.009906522185985978
+            "premiumError": 0.017018270003859914,
+            "absPremiumError": 0.017018270003859914,
+            "error": -0.01612786573467484,
+            "absError": 0.01612786573467484
           }
         ]
       }
@@ -227734,7 +227694,7 @@
         "betaGap": 0.00036565794162290717,
         "adaptiveK": 1,
         "adaptiveBias": 0,
-        "lastTargetReturn": 0.019369369369369283,
+        "lastTargetReturn": 0.08130799823243473,
         "learningRate": 0.24,
         "sampleCount": 153,
         "meanAbsError": 0.011605280577308613,
@@ -228675,20 +228635,19 @@
           },
           {
             "estimateDate": "2026-11-27",
-            "estimatedNav": 0.9317362543507569,
+            "estimatedNav": 1.0088846093832209,
             "marketPrice": 1.001,
-            "premiumRate": 0.07433836058843357,
-            "futuresProxyPremiumRate": null,
+            "premiumRate": -0.007815174609553499,
             "marketPriceDate": "2026-11-27",
             "marketPriceTime": "16:14:35",
             "marketPriceType": "intraday",
-            "anchorNav": 0.9052,
+            "anchorNav": 0.9788,
             "leadReturn": 0.08,
-            "closeGapReturn": 0.019664162615996572,
-            "impliedReturn": 0.029315349481613816,
+            "closeGapReturn": -0.057008581937065705,
+            "impliedReturn": 0.03073621718759802,
             "adaptiveUsed": false,
             "adaptiveShockTriggered": false,
-            "createdAt": "2026-11-27T08:22:49.735Z"
+            "createdAt": "2026-11-29T16:48:20.069Z"
           }
         ],
         "errors": [
@@ -228714,10 +228673,7 @@
             "premiumError": 0.018550370850685893,
             "absPremiumError": 0.018550370850685893,
             "error": -0.01856805178652443,
-            "absError": 0.01856805178652443,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.01856805178652443
           },
           {
             "date": "2026-09-02",
@@ -228729,10 +228685,7 @@
             "premiumError": 0.031755412502173286,
             "absPremiumError": 0.031755412502173286,
             "error": -0.03205864205046527,
-            "absError": 0.03205864205046527,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.03205864205046527
           },
           {
             "date": "2026-09-03",
@@ -228744,10 +228697,7 @@
             "premiumError": -0.014768738457669461,
             "absPremiumError": 0.014768738457669461,
             "error": 0.014945721827787972,
-            "absError": 0.014945721827787972,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.014945721827787972
           },
           {
             "date": "2026-09-04",
@@ -228759,10 +228709,7 @@
             "premiumError": -0.0036483547370150804,
             "absPremiumError": 0.0036483547370150804,
             "error": 0.0036515495159032962,
-            "absError": 0.0036515495159032962,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.0036515495159032962
           },
           {
             "date": "2026-09-07",
@@ -228774,10 +228721,7 @@
             "premiumError": -0.0021065325338200935,
             "absPremiumError": 0.0021065325338200935,
             "error": 0.0020972903810985155,
-            "absError": 0.0020972903810985155,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.0020972903810985155
           },
           {
             "date": "2026-09-08",
@@ -228789,10 +228733,7 @@
             "premiumError": 0.020237224244169183,
             "absPremiumError": 0.020237224244169183,
             "error": -0.020113710836513365,
-            "absError": 0.020113710836513365,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.020113710836513365
           },
           {
             "date": "2026-09-09",
@@ -228804,10 +228745,7 @@
             "premiumError": -0.02655678705929221,
             "absPremiumError": 0.02655678705929221,
             "error": 0.02642975768852107,
-            "absError": 0.02642975768852107,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.02642975768852107
           },
           {
             "date": "2026-09-10",
@@ -228819,10 +228757,7 @@
             "premiumError": 0.011167396068063828,
             "absPremiumError": 0.011167396068063828,
             "error": -0.011151588668319667,
-            "absError": 0.011151588668319667,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.011151588668319667
           },
           {
             "date": "2026-09-11",
@@ -228834,10 +228769,7 @@
             "premiumError": -0.014892889004792353,
             "absPremiumError": 0.014892889004792353,
             "error": 0.014848805392978282,
-            "absError": 0.014848805392978282,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.014848805392978282
           },
           {
             "date": "2026-09-14",
@@ -228849,10 +228781,7 @@
             "premiumError": -0.017650393161692923,
             "absPremiumError": 0.017650393161692923,
             "error": 0.017428402164913592,
-            "absError": 0.017428402164913592,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.017428402164913592
           },
           {
             "date": "2026-09-15",
@@ -228864,10 +228793,7 @@
             "premiumError": 0.01806240957549121,
             "absPremiumError": 0.01806240957549121,
             "error": -0.017810195141459984,
-            "absError": 0.017810195141459984,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.017810195141459984
           },
           {
             "date": "2026-09-16",
@@ -228879,10 +228805,7 @@
             "premiumError": 0.0009498282723425788,
             "absPremiumError": 0.0009498282723425788,
             "error": -0.0009400928074508874,
-            "absError": 0.0009400928074508874,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.0009400928074508874
           },
           {
             "date": "2026-09-17",
@@ -228894,10 +228817,7 @@
             "premiumError": 0.0058104365251727685,
             "absPremiumError": 0.0058104365251727685,
             "error": -0.00576592078933702,
-            "absError": 0.00576592078933702,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.00576592078933702
           },
           {
             "date": "2026-09-18",
@@ -228909,10 +228829,7 @@
             "premiumError": -0.007266135940087182,
             "absPremiumError": 0.007266135940087182,
             "error": 0.00722645086578777,
-            "absError": 0.00722645086578777,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.00722645086578777
           },
           {
             "date": "2026-09-21",
@@ -228924,10 +228841,7 @@
             "premiumError": 0.015084707277923992,
             "absPremiumError": 0.015084707277923992,
             "error": -0.015046365916722593,
-            "absError": 0.015046365916722593,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.015046365916722593
           },
           {
             "date": "2026-09-22",
@@ -228939,10 +228853,7 @@
             "premiumError": -0.00138752431803979,
             "absPremiumError": 0.00138752431803979,
             "error": 0.0013910021743048784,
-            "absError": 0.0013910021743048784,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.0013910021743048784
           },
           {
             "date": "2026-09-23",
@@ -228954,10 +228865,7 @@
             "premiumError": -0.01662398883886773,
             "absPremiumError": 0.01662398883886773,
             "error": 0.01653854908828367,
-            "absError": 0.01653854908828367,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.01653854908828367
           },
           {
             "date": "2026-09-24",
@@ -228969,10 +228877,7 @@
             "premiumError": -0.0034198858513438957,
             "absPremiumError": 0.0034198858513438957,
             "error": 0.003409572263097127,
-            "absError": 0.003409572263097127,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.003409572263097127
           },
           {
             "date": "2026-09-28",
@@ -228996,10 +228901,7 @@
             "premiumError": 0.025185378293393956,
             "absPremiumError": 0.025185378293393956,
             "error": -0.025086856093261112,
-            "absError": 0.025086856093261112,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.025086856093261112
           },
           {
             "date": "2026-10-08",
@@ -229011,10 +228913,7 @@
             "premiumError": 0.09921443217549297,
             "absPremiumError": 0.09921443217549297,
             "error": -0.09486104200278223,
-            "absError": 0.09486104200278223,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.09486104200278223
           },
           {
             "date": "2026-10-09",
@@ -229026,10 +228925,7 @@
             "premiumError": -0.006525173182516553,
             "absPremiumError": 0.006525173182516553,
             "error": 0.00662100281968403,
-            "absError": 0.00662100281968403,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.00662100281968403
           },
           {
             "date": "2026-10-12",
@@ -229041,10 +228937,7 @@
             "premiumError": 0.007959346991733396,
             "absPremiumError": 0.007959346991733396,
             "error": -0.007745550647646926,
-            "absError": 0.007745550647646926,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.007745550647646926
           },
           {
             "date": "2026-10-13",
@@ -229056,10 +228949,7 @@
             "premiumError": -0.012060214186393026,
             "absPremiumError": 0.012060214186393026,
             "error": 0.011935890236690172,
-            "absError": 0.011935890236690172,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.011935890236690172
           },
           {
             "date": "2026-10-14",
@@ -229071,10 +228961,7 @@
             "premiumError": 0.0019045769396326406,
             "absPremiumError": 0.0019045769396326406,
             "error": -0.0018845077038261993,
-            "absError": 0.0018845077038261993,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.0018845077038261993
           },
           {
             "date": "2026-10-15",
@@ -229086,10 +228973,7 @@
             "premiumError": -0.016313633808418215,
             "absPremiumError": 0.016313633808418215,
             "error": 0.016072325368025497,
-            "absError": 0.016072325368025497,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.016072325368025497
           },
           {
             "date": "2026-10-16",
@@ -229101,10 +228985,7 @@
             "premiumError": 0.008296145669259403,
             "absPremiumError": 0.008296145669259403,
             "error": -0.008186798850627897,
-            "absError": 0.008186798850627897,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.008186798850627897
           },
           {
             "date": "2026-10-19",
@@ -229116,10 +228997,7 @@
             "premiumError": -0.0038122602329646593,
             "absPremiumError": 0.0038122602329646593,
             "error": 0.0037577538905306795,
-            "absError": 0.0037577538905306795,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.0037577538905306795
           },
           {
             "date": "2026-10-20",
@@ -229131,10 +229009,7 @@
             "premiumError": 0.03178712695548935,
             "absPremiumError": 0.03178712695548935,
             "error": -0.03131863938022006,
-            "absError": 0.03131863938022006,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.03131863938022006
           },
           {
             "date": "2026-10-21",
@@ -229146,10 +229021,7 @@
             "premiumError": -0.01920781890880141,
             "absPremiumError": 0.01920781890880141,
             "error": 0.01922776103212942,
-            "absError": 0.01922776103212942,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.01922776103212942
           },
           {
             "date": "2026-10-22",
@@ -229161,10 +229033,7 @@
             "premiumError": -0.011504557012942618,
             "absPremiumError": 0.011504557012942618,
             "error": 0.011397822486057363,
-            "absError": 0.011397822486057363,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.011397822486057363
           },
           {
             "date": "2026-10-23",
@@ -229176,10 +229045,7 @@
             "premiumError": 0.008136355200361711,
             "absPremiumError": 0.008136355200361711,
             "error": -0.008015177641716775,
-            "absError": 0.008015177641716775,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.008015177641716775
           },
           {
             "date": "2026-10-27",
@@ -229215,10 +229081,7 @@
             "premiumError": -0.00009930630214016745,
             "absPremiumError": 0.00009930630214016745,
             "error": 0.00009724646426212402,
-            "absError": 0.00009724646426212402,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.00009724646426212402
           },
           {
             "date": "2026-11-02",
@@ -229230,10 +229093,7 @@
             "premiumError": 0.0009664944118381591,
             "absPremiumError": 0.0009664944118381591,
             "error": -0.0009514752847354924,
-            "absError": 0.0009514752847354924,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.0009514752847354924
           },
           {
             "date": "2026-11-03",
@@ -229245,10 +229105,7 @@
             "premiumError": -0.01757478866230655,
             "absPremiumError": 0.01757478866230655,
             "error": 0.017456879084474908,
-            "absError": 0.017456879084474908,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.017456879084474908
           },
           {
             "date": "2026-11-04",
@@ -229260,10 +229117,7 @@
             "premiumError": 0.016258397957135573,
             "absPremiumError": 0.016258397957135573,
             "error": -0.015883993169221067,
-            "absError": 0.015883993169221067,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.015883993169221067
           },
           {
             "date": "2026-11-05",
@@ -229275,10 +229129,7 @@
             "premiumError": -0.013130158870187092,
             "absPremiumError": 0.013130158870187092,
             "error": 0.01296211759254895,
-            "absError": 0.01296211759254895,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.01296211759254895
           },
           {
             "date": "2026-11-06",
@@ -229290,10 +229141,7 @@
             "premiumError": 0.018419553307625347,
             "absPremiumError": 0.018419553307625347,
             "error": -0.018143162937823365,
-            "absError": 0.018143162937823365,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.018143162937823365
           },
           {
             "date": "2026-11-09",
@@ -229305,10 +229153,7 @@
             "premiumError": 0.010268810621691493,
             "absPremiumError": 0.010268810621691493,
             "error": -0.01014720920205836,
-            "absError": 0.01014720920205836,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.01014720920205836
           },
           {
             "date": "2026-11-10",
@@ -229320,10 +229165,7 @@
             "premiumError": -0.011188485019857142,
             "absPremiumError": 0.011188485019857142,
             "error": 0.010834746323697075,
-            "absError": 0.010834746323697075,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.010834746323697075
           },
           {
             "date": "2026-11-11",
@@ -229335,10 +229177,7 @@
             "premiumError": 0.0197288526846382,
             "absPremiumError": 0.0197288526846382,
             "error": -0.01904478955325395,
-            "absError": 0.01904478955325395,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.01904478955325395
           },
           {
             "date": "2026-11-12",
@@ -229350,10 +229189,7 @@
             "premiumError": -0.01399008665375856,
             "absPremiumError": 0.01399008665375856,
             "error": 0.013825701407063296,
-            "absError": 0.013825701407063296,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.013825701407063296
           },
           {
             "date": "2026-11-13",
@@ -229365,10 +229201,7 @@
             "premiumError": 0.011527542183079165,
             "absPremiumError": 0.011527542183079165,
             "error": -0.01135799961108619,
-            "absError": 0.01135799961108619,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.01135799961108619
           },
           {
             "date": "2026-11-16",
@@ -229380,10 +229213,7 @@
             "premiumError": -0.03678175522813798,
             "absPremiumError": 0.03678175522813798,
             "error": 0.036821484022417916,
-            "absError": 0.036821484022417916,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.036821484022417916
           },
           {
             "date": "2026-11-17",
@@ -229395,10 +229225,7 @@
             "premiumError": 0.010261881069770551,
             "absPremiumError": 0.010261881069770551,
             "error": -0.010127469432952507,
-            "absError": 0.010127469432952507,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.010127469432952507
           },
           {
             "date": "2026-11-18",
@@ -229410,10 +229237,7 @@
             "premiumError": -0.017301292358457454,
             "absPremiumError": 0.017301292358457454,
             "error": 0.017172510218351977,
-            "absError": 0.017172510218351977,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.017172510218351977
           },
           {
             "date": "2026-11-19",
@@ -229425,10 +229249,7 @@
             "premiumError": -0.013758806306170879,
             "absPremiumError": 0.013758806306170879,
             "error": 0.013604956857860895,
-            "absError": 0.013604956857860895,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.013604956857860895
           },
           {
             "date": "2026-11-20",
@@ -229440,10 +229261,7 @@
             "premiumError": 0.00673425414306883,
             "absPremiumError": 0.00673425414306883,
             "error": -0.006695933952165833,
-            "absError": 0.006695933952165833,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.006695933952165833
           },
           {
             "date": "2026-11-23",
@@ -229455,10 +229273,7 @@
             "premiumError": -0.014942756337046448,
             "absPremiumError": 0.014942756337046448,
             "error": 0.01505608192711283,
-            "absError": 0.01505608192711283,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.01505608192711283
           },
           {
             "date": "2026-11-24",
@@ -229470,10 +229285,7 @@
             "premiumError": -0.0013760496501121766,
             "absPremiumError": 0.0013760496501121766,
             "error": 0.0013826232327629473,
-            "absError": 0.0013826232327629473,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.0013826232327629473
           },
           {
             "date": "2026-11-25",
@@ -229485,25 +229297,19 @@
             "premiumError": 0.019375329578606326,
             "absPremiumError": 0.019375329578606326,
             "error": -0.01947562196753272,
-            "absError": 0.01947562196753272,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null
+            "absError": 0.01947562196753272
           },
           {
             "date": "2026-11-26",
             "marketPrice": 0.923,
-            "estimatedNav": 0.919789816910121,
+            "estimatedNav": 0.9211046729066434,
             "actualNav": 0.9788,
-            "premiumRate": 0.0034901267994715823,
+            "premiumRate": 0.002057667439006261,
             "actualPremiumRate": -0.057008581937065705,
-            "premiumError": 0.06049870873653729,
-            "absPremiumError": 0.06049870873653729,
-            "futuresProxyPremiumRate": null,
-            "futuresProxyPremiumError": null,
-            "absFuturesProxyPremiumError": null,
-            "error": -0.06028829494266352,
-            "absError": 0.06028829494266352
+            "premiumError": 0.059066249376071966,
+            "absPremiumError": 0.059066249376071966,
+            "error": -0.05894496025067075,
+            "absError": 0.05894496025067075
           }
         ]
       }
